@@ -74,6 +74,10 @@ Then look at it: `pnpm preview`, and check at 1440 px and 390 px
 ## Astro notes (Astro 7.3, verified 2026-10)
 
 - `astro build` does not type-check; `pnpm check` (`astro check`) does.
+- TypeScript stays on 6 (checked 2026-11-04): with TS 7 `astro check` aborts
+  ("does not currently support TypeScript 7.0") and typescript-eslint (peer
+  `<6.1.0`) breaks the lint. Nothing here runs `tsc`, so the TS 7 + TS 6 alias
+  buys nothing. Retest: `pnpm view @astrojs/check peerDependencies`.
 - `compressHTML` removes the line break between two inline elements: use
   `{' '}` where words must stay apart.
 - Template line breaks inside `<pre>` render as blank lines; build code blocks
