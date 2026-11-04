@@ -3,9 +3,9 @@
   "type": "module",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@12.8.1",
+  "packageManager": "pnpm@12.16.1+sha512.091d1dee7927575661b25dab3c2ae31cafc1c54d6b71ed6a6600cf0c1cb10434a447eae14015f1b23e2e6bedeed79df94a932e2164d2832280dce3fb32f656d1",
   "engines": {
-    "node": ">=24.16.0"
+    "node": ">=26.13.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -25,26 +25,26 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.4",
-    "@tailwindcss/vite": "4.3.3",
-    "astro": "^7.3.4",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/vite": "4.3.4",
+    "astro": "^7.4.5",
+    "tailwindcss": "^4.3.4"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@eslint/css": "^2.0.0",
+    "@astrojs/check": "^0.9.12",
+    "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
-    "astro-eslint-parser": "^3.1.0",
-    "eslint": "^10.11.0",
+    "astro-eslint-parser": "^3.2.0",
+    "eslint": "^10.14.0",
     "eslint-plugin-astro": "^3.2.1",
     "eslint-plugin-jsx-a11y-x": "^0.2.0",
-    "globals": "^17.12.0",
+    "globals": "^17.14.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
-    "prettier": "^3.9.9",
-    "prettier-plugin-astro": "^1.1.0",
-    "sharp": "^0.35.4",
-    "tailwind-csstree": "^0.4.0",
+    "lint-staged": "^17.6.0",
+    "prettier": "^3.9.10",
+    "prettier-plugin-astro": "^1.1.2",
+    "sharp": "^0.35.5",
+    "tailwind-csstree": "^0.4.2",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.70.1"
+    "typescript-eslint": "^8.72.1"
   }
 }
