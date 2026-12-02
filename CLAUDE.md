@@ -26,7 +26,7 @@ GitHub Pages under `/linmbc-site` by `.github/workflows/deploy.yml`.
 - Claims about the app must be true of the app. Read its code or README
   before writing copy; product terms (profile names, button labels such as
   "Add profile", "Record") come from the app's catalogs
-  `../linmbc/src/linmbc/locales/*.json`. Key names stay as the app shows them
+  `../linmbc/crates/linmbc_core/locales/*.json`. Key names stay as the app shows them
   ("Ctrl", not "Strg").
 - Colors and fonts come from the tokens in `global.css`; no hex in components.
 - Motion only on `transform`/`opacity`; the reduced-motion block in

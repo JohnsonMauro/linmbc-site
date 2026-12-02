@@ -28,7 +28,7 @@ pnpm lint && pnpm format:check && pnpm check && pnpm copy:check && pnpm build
   `pnpm copy:check` fails when a locale misses a key or an array item, or when
   a key is no longer used.
 - The other nine languages are machine translated. Product terms follow the
-  app's own catalogs (`linmbc/src/linmbc/locales/*.json`), so the page and the
+  app's own catalogs (`linmbc/crates/linmbc_core/locales/*.json`), so the page and the
   screenshots say the same thing.
 
 ## Images
