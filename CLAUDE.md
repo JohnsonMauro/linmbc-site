@@ -1,7 +1,7 @@
 # CLAUDE.md — linmbc-site
 
 Landing page for LinMBC (the app lives in the sibling `../linmbc` repo).
-Astro 7 + Tailwind 4, static, **no React**: interactivity is plain `<script>`
+Astro + Tailwind, static, **no React**: interactivity is plain `<script>`
 (copy buttons, saving the picked language, the hero backdrop). pnpm. Deployed to
 GitHub Pages under `/linmbc-site` by `.github/workflows/deploy.yml`.
 
@@ -71,13 +71,15 @@ pnpm lint && pnpm format:check && pnpm check && pnpm copy:check && pnpm build
 Then look at it: `pnpm preview`, and check at 1440 px and 390 px
 (`document.documentElement.scrollWidth` must equal the viewport width).
 
-## Astro notes (Astro 7.3, verified 2026-10)
+## Astro notes
 
 - `astro build` does not type-check; `pnpm check` (`astro check`) does.
-- TypeScript stays on 6 (checked 2026-11-04): with TS 7 `astro check` aborts
-  ("does not currently support TypeScript 7.0") and typescript-eslint (peer
-  `<6.1.0`) breaks the lint. Nothing here runs `tsc`, so the TS 7 + TS 6 alias
-  buys nothing. Retest: `pnpm view @astrojs/check peerDependencies`.
+- TypeScript stays on the newest major that `astro check` and typescript-eslint
+  accept: past it `astro check` aborts and the lint breaks. `ncu` offers the
+  next major anyway; reject it until both peer ranges include it
+  (`pnpm view @astrojs/check peerDependencies`,
+  `pnpm view typescript-eslint peerDependencies`). Nothing here runs `tsc`, so
+  aliasing the new compiler beside the old one buys nothing.
 - `compressHTML` removes the line break between two inline elements: use
   `{' '}` where words must stay apart.
 - Template line breaks inside `<pre>` render as blank lines; build code blocks
