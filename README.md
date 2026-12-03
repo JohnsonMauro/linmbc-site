@@ -35,7 +35,7 @@ pnpm lint && pnpm format:check && pnpm check && pnpm copy:check && pnpm build
 
 | What | How |
 |---|---|
-| App screenshots (`public/screenshots/`) | in the app repo: `QT_QPA_PLATFORM=offscreen QT_QPA_PLATFORMTHEME=kde .venv/bin/python scripts/gui_screenshots.py <dir>`, then `pnpm screenshots <dir>` |
+| App screenshots (`public/screenshots/`) | in the app repo: `cargo xtask screenshots <dir>` (headless, uses the GPU), then `pnpm screenshots <dir>` |
 | Link cards (`public/img/og-*.png`) | `CHROME_PATH=brave pnpm og:images` (needs network for the web fonts) |
 | Favicons | `pnpm favicons` (from `public/favicon.svg`, the app's logo) |
 

@@ -3,9 +3,8 @@
 //   pnpm screenshots <dir>
 //
 // <dir> holds main-<lang>.png and mapping-<lang>.png rendered by the app repo:
-//   cd ../linmbc && QT_QPA_PLATFORM=offscreen QT_QPA_PLATFORMTHEME=kde \
-//     .venv/bin/python scripts/gui_screenshots.py <dir>
-// (offscreen, fake daemon, no personal data; Breeze style and colors).
+//   cd ../linmbc && cargo xtask screenshots <dir>
+// (headless egui on wgpu, detached client, no personal data; dark theme).
 import { readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
